@@ -12,6 +12,8 @@ development, staging, and production.
 This package provides structured, environment-based configuration
 loading with support for multiple file formats.
 
+[Step-by-Step Guide to Integrate a Multi-Environment Configuration Server in NodeJs.](https://www.sevensquaretech.com/secure-multi-environment-configuration-server-nodejs-with-code/)
+
 ---
 
 Features
